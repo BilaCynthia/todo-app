@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Todo App</title>
+    <!-- Use Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Elements -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <div class="glass-panel">
+            <header>
+                <h1>Tasks</h1>
+                <p class="subtitle">What needs to be done?</p>
+            </header>
+            
+            <form id="todo-form">
+                <div class="input-wrapper">
+                    <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off">
+                    <button type="submit" class="add-btn">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+            </form>
+
+            <div class="todo-list-container">
+                <ul id="todo-list">
+                    <!-- Tasks will be injected here via JS -->
+                </ul>
+            </div>
+            
+            <div class="todo-footer" id="todo-footer">
+                <span class="items-left"><span id="task-count">0</span> items</span>
+                <button id="clear-completed" class="clear-btn">Clear completed</button>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
